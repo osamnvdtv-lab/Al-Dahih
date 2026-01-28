@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>تواصل معنا | الدحيح المختصر</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body class="bg-gray-50 font-tajawal">
+
+<main class="max-w-6xl mx-auto px-4 py-12">
+
+    <h1 class="text-4xl font-bold text-center text-indigo-600 mb-10">
+        تواصل معنا
+    </h1>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+
+        <!-- الفورم -->
+        <div class="bg-white p-8 rounded-xl shadow">
+            <h2 class="text-2xl font-bold mb-6">أرسل لنا رسالة</h2>
+
+            <form action="https://formsubmit.co/osmanvdtv@gmail.com" method="POST" class="space-y-5">
+
+                <!-- إعدادات FormSubmit -->
+                <input type="hidden" name="_subject" value="رسالة جديدة من صفحة التواصل">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_next" value="thankyou.html">
+                <input type="hidden" name="_cc" value="osmanvdtv@gmail.com"> <!-- نسخة للمرسل -->
+
+                <input type="text" name="name" placeholder="الاسم الكامل" required
+                       class="w-full p-3 border rounded-lg mb-4">
+
+                <input type="email" name="email" placeholder="البريد الإلكتروني" required
+                       class="w-full p-3 border rounded-lg mb-4">
+
+                <select name="subject" class="w-full p-3 border rounded-lg mb-4">
+                    <option>اقتراح</option>
+                    <option>سؤال</option>
+                    <option>شراكة</option>
+                    <option>أخرى</option>
+                </select>
+
+                <textarea name="message" placeholder="اكتب رسالتك هنا" required
+                          class="w-full p-3 border rounded-lg mb-4" rows="5"></textarea>
+
+                <button type="submit"
+                        class="w-full bg-indigo-600 text-white py-3 rounded-lg font-bold hover:bg-indigo-700">
+                    إرسال الرسالة
+                </button>
+
+            </form>
+        </div>
+
+        <!-- معلومات التواصل -->
+        <div class="bg-white p-8 rounded-xl shadow space-y-6">
+            <h2 class="text-2xl font-bold mb-4">معلومات التواصل</h2>
+
+            <div class="flex items-center gap-4">
+                <i data-feather="mail"></i>
+                <a href="osmanvdtv@gmail.com" class="text-indigo-600 font-bold">
+                    osmanvdtv@gmail.com
+                </a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <i data-feather="send"></i>
+                <a href="https://t.me/osmAn5788" class="text-indigo-600">
+                  @https://t.me/osmAn5788
+                </a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <i data-feather="clock"></i>
+                <p>يوميًا من 9 صباحًا حتى 5 مساءً</p>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+<script>
+    feather.replace();
+</script>
+
+</body>
+</html>
